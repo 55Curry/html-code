@@ -1,0 +1,53 @@
+body{
+    background-color: #DDE6F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Outfit", sans-serif;
+}
+
+.container{
+    background-color: white;
+    width: 320px;
+
+    padding: 180px 18px 35px 18px;
+
+    border-radius: 20px;
+    text-align: center;
+
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container img{
+
+    width: 325px;
+    height: 325px;
+
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.main-title{
+    font-size: 22px;
+    color: #1F3251;
+    font-weight: 700;
+
+    padding: 0px 15px;
+    margin-bottom: 20px;
+
+}
+
+.small-title {
+    font-size: 15px;
+    color: #7BB79D;
+    font-weight: 400;
+    line-height: 28px;
+
+    text-align: center;
+}
